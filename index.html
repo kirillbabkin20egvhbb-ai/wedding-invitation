@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Playfair+Display+SC:wght@400;700&display=swap" rel="stylesheet">
+  <title>Виктория & Кирилл</title>
+<style>
+      /*настройки стилей страницы*/
+body {
+        padding-bottom: 3rem;
+        background-color: #f3eeeb;
+        height: 100%;
+        margin: 0;
+        padding-top: 50px;
+        font-size: 24px;
+        font-family: 'Playfair Display SC', serif;
+      }
+p{
+  text-align: center;
+  width:400px;
+  margin:0 auto;
+  margin-bottom:40px;
+  font-size: 20px;
+ }
+.line {
+  width: 2px;
+  height: 100px;
+  background-color: black;
+  margin: 0 auto;
+}
+.week {
+    display: flex;
+    justify-content: center;
+    font-size: 24px; 
+}
+.container {
+    text-align: center;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap; /* Разрешает перенос строк */
+    width: 350px;    /* Ограничиваем ширину, чтобы по 7 чисел влезало (напр. по 30px каждое) */
+    line-height: 2;
+    font-size: 24px;  
+    margin-bottom:40px;
+}
+.f{margin-top:20px;
+   font-size: 32px;
+   text-align: center;
+   margin:0 auto;
+   margin-bottom:20px;
+   font-weight: bold;}
+
+.h{margin-top:40px;
+   font-size: 50px;
+   text-align: center;
+   margin:0 auto;
+   font-weight: bold; 
+ }
+
+.g{padding-top: 1px;
+   font-size: 24px;
+   text-align: center;
+   margin:0 auto;
+ }
+
+.d{
+   font-family:'Great Vibes', cursive;
+   padding-top: 50px;
+   margin-top:40px;
+   font-size: 40px;
+   text-align: center;
+   margin:0 auto;
+ }
+
+/* Стили таймера */
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+    
+}
+
+.countdown-timer div {
+   
+    color: black;
+    padding: 25px 15px;
+    border-radius: 15px;
+    min-width: 120px;
+ border: 2px solid rgba(112, 66, 20, 0.8); /* Белая с 30% непрозрачностью */
+
+}
+.image {text-align: center;
+   margin:0 auto;}
+.small-photo{width: 500px;
+        height: auto;
+         text-align: center;
+ text-align: center;
+   margin:0 auto;}
+
+.countdown-timer span {
+    display: block;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+}      
+    </style>
+</head>
+
+<body>
+  <div class="f">ДОРОГИЕ РОДНЫЕ И БЛИЗКИЕ!</div>
+  <p>Совсем коро состоится наша свадьба!
+     Мы рады пригласить вас стать
+     свидетелями этого торжества
+     и разделить с нами самые
+     яркие моменты!</p>
+<div class="f">ИЮНЬ</div>
+<div class="week">
+<script>
+  const days = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+  
+  document.write('<div style="display: flex; gap: 0px;">');
+  
+  days.forEach(day => {
+    document.write(`
+      <div style="width: 50px; text-align: center; ">
+        ${day}
+      </div>
+    `);
+  });
+  document.write('</div>');
+</script>
+</div>  
+<div class="container">
+ <script>
+    for (let i = 1; i <= 31; i++) {
+        let color = "black"; // Обычный цвет
+              
+        if (i == 26) {
+            color = "red";
+          
+        }
+
+        // Добавляем стиль напрямую в тег (inline style)
+        document.write('<div style="color:' + color + ';width: 50px;">' + i + '</div>');
+    }
+</script>
+</div>
+<div class="f">ЛОКАЦИЯ</div>
+<div class="mirrored-container">
+    <img src="165.png" alt="Original" class="original">
+ <div class="spacer"></div> <!-- Разделитель -->
+    <img src="165.png" alt="Mirrored" class="mirrored">
+</div>
+
+<style>
+.mirrored-container {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin:0 auto;
+}
+
+.mirrored-container img {
+    width: calc(50% - 10px); /* Минус половина ширины разделителя */
+    height: auto;
+    object-fit: cover;
+}
+
+.spacer {
+    width: 100px; /* Ширина разделителя */
+    flex-shrink: 0;
+}
+
+.mirrored {
+    transform: scaleX(-1);
+}
+</style>
+<p>Ждем вас по адресу: Воронова 14/4 к1</p>
+<div style="text-align: center;">
+<img src="R.jpg" class="small-photo" alt="Описание картинки" style="border-radius: 20px;">
+</div>
+
+<div class="f">ПРОГРАММА</div>
+<div class="h">16:20</div>
+<div class="g">Сбор гостей</div>
+<div class="line"></div>
+<div class="h">16:40</div>
+<div class="g">Торжественная регистрация</div>
+<div class="line"></div>
+<div class="h">17:40</div>
+<div class="g">Праздничный банкет</div>
+
+
+
+
+<div class="d">Мы будем счастливы видеть вас на нашем празднике через</div>
+<section class="countdown card">
+                <div class="countdown-timer" id="countdown">
+                <div><span id="days">0</span> дней</div>
+                <div><span id="hours">0</span> часов</div>
+                <div><span id="minutes">0</span> минут</div>
+<script>
+// Обратный отсчет до даты свадьбы
+function updateCountdown() {
+    const weddingDate = new Date('June, 2026 16:00:00').getTime();
+    const now = new Date().getTime();
+    const timeLeft = weddingDate - now;
+
+    const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+
+    document.getElementById('days').textContent = days;
+    document.getElementById('hours').textContent = hours;
+    document.getElementById('minutes').textContent = minutes;
+}
+
+// Запускаем обновление каждую секунду
+setInterval(updateCountdown, 1000);
+updateCountdown(); // Первый запуск
+</script>
+            </div>
+        </section>
+
+</body>
+</html>
